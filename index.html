@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Taberna del Dado | Juegos de Mesa</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVEGACIÓN ========== -->
+  <header class="header">
+    <div class="header__contenedor">
+      <a href="index.html" class="header__logo">
+        <span class="header__icono">🎲</span>
+        <h1 class="header__titulo">La Taberna del Dado</h1>
+      </a>
+      <button class="header__menu-btn" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
+      <nav>
+        <ul class="nav__lista" id="navLista"></ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO / BANNER PRINCIPAL ========== -->
+  <section class="hero">
+    <h2 class="hero__titulo">Bienvenido a <span>La Taberna del Dado</span></h2>
+    <p class="hero__subtitulo">
+      Tu tienda favorita de juegos de mesa. Descubre mundos, desafía tu mente y comparte momentos inolvidables.
+    </p>
+    <a href="#categorias" class="hero__btn">Explorar Catálogo</a>
+  </section>
+
+  <!-- ========== SECCIÓN DE CATEGORÍAS ========== -->
+  <section class="categorias" id="categorias">
+    <h2 class="seccion__titulo">Nuestras Categorías</h2>
+
+    <div class="categorias__grid">
+
+      <!-- Categoría 1: Estrategia -->
+      <a href="estrategia.html" class="categoria-card">
+        <div class="categoria-card__img-container">
+          <img 
+            src="https://placehold.co/400x250/1a1a2e/e94560?text=Estrategia&font=raleway" 
+            alt="Juegos de Estrategia" 
+            class="categoria-card__img"
+          >
+          <div class="categoria-card__overlay"></div>
+        </div>
+        <div class="categoria-card__contenido">
+          <h3 class="categoria-card__nombre">🧠 Estrategia</h3>
+          <p class="categoria-card__desc">Juegos que desafían tu mente y planificación táctica.</p>
+          <span class="categoria-card__btn">Ver Juegos →</span>
+        </div>
+      </a>
+
+      <!-- Categoría 2: Familiares -->
+      <a href="familiares.html" class="categoria-card">
+        <div class="categoria-card__img-container">
+          <img 
+            src="https://placehold.co/400x250/16213e/f5a623?text=Familiares&font=raleway" 
+            alt="Juegos Familiares" 
+            class="categoria-card__img"
+          >
+          <div class="categoria-card__overlay"></div>
+        </div>
+        <div class="categoria-card__contenido">
+          <h3 class="categoria-card__nombre">👨‍👩‍👧‍👦 Familiares</h3>
+          <p class="categoria-card__desc">Diversión para toda la familia, de todas las edades.</p>
+          <span class="categoria-card__btn">Ver Juegos →</span>
+        </div>
+      </a>
+
+      <!-- Categoría 3: Cooperativos -->
+      <a href="cooperativos.html" class="categoria-card">
+        <div class="categoria-card__img-container">
+          <img 
+            src="https://placehold.co/400x250/0f3460/2ecc71?text=Cooperativos&font=raleway" 
+            alt="Juegos Cooperativos" 
+            class="categoria-card__img"
+          >
+          <div class="categoria-card__overlay"></div>
+        </div>
+        <div class="categoria-card__contenido">
+          <h3 class="categoria-card__nombre">🤝 Cooperativos</h3>
+          <p class="categoria-card__desc">Trabaja en equipo para superar los desafíos juntos.</p>
+          <span class="categoria-card__btn">Ver Juegos →</span>
+        </div>
+      </a>
+
+      <!-- Categoría 4: Party Games -->
+      <a href="party.html" class="categoria-card">
+        <div class="categoria-card__img-container">
+          <img 
+            src="https://placehold.co/400x250/2d132c/ff6b81?text=Party+Games&font=raleway" 
+            alt="Party Games" 
+            class="categoria-card__img"
+          >
+          <div class="categoria-card__overlay"></div>
+        </div>
+        <div class="categoria-card__contenido">
+          <h3 class="categoria-card__nombre">🎉 Party Games</h3>
+          <p class="categoria-card__desc">Risas garantizadas en reuniones y celebraciones.</p>
+          <span class="categoria-card__btn">Ver Juegos →</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__contenedor">
+      <div class="footer__seccion">
+        <h3>🎲 La Taberna del Dado</h3>
+        <p>Tu tienda de juegos de mesa favorita. Llevamos la diversión a tu hogar desde 2024.</p>
+      </div>
+      <div class="footer__seccion">
+        <h3>Categorías</h3>
+        <a href="estrategia.html">Estrategia</a><br>
+        <a href="familiares.html">Familiares</a><br>
+        <a href="cooperativos.html">Cooperativos</a><br>
+        <a href="party.html">Party Games</a>
+      </div>
+      <div class="footer__seccion">
+        <h3>Contacto</h3>
+        <p>📍 Av. Libertador 1234, Santiago</p>
+        <p>📧 contacto@latabernadeldado.cl</p>
+        <p>📞 +56 9 1234 5678</p>
+      </div>
+      <div class="footer__seccion">
+        <h3>Síguenos</h3>
+        <p>Instagram: @latabernadeldado</p>
+        <p>Facebook: /latabernadeldado</p>
+        <p>TikTok: @latabernadeldado</p>
+      </div>
+    </div>
+    <p class="footer__bottom">© 2026 La Taberna del Dado — Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+
+</body>
+</html>

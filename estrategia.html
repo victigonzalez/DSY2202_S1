@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estrategia | La Taberna del Dado</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header">
+    <div class="header__contenedor">
+      <a href="index.html" class="header__logo">
+        <span class="header__icono">🎲</span>
+        <h1 class="header__titulo">La Taberna del Dado</h1>
+      </a>
+      <button class="header__menu-btn" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
+      <nav>
+        <ul class="nav__lista" id="navLista"></ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== NAVEGACIÓN ENTRE CATEGORÍAS ========== -->
+  <nav class="nav-categorias">
+    <a href="index.html" class="nav-categorias__enlace">← Inicio</a>
+    <a href="estrategia.html" class="nav-categorias__enlace nav-categorias__enlace--activo">Estrategia</a>
+    <a href="familiares.html" class="nav-categorias__enlace">Familiares</a>
+    <a href="cooperativos.html" class="nav-categorias__enlace">Cooperativos</a>
+    <a href="party.html" class="nav-categorias__enlace">Party Games</a>
+  </nav>
+
+  <!-- ========== HERO DE CATEGORÍA ========== -->
+  <section class="categoria-hero">
+    <h2 class="categoria-hero__titulo">🧠 Juegos de <span>Estrategia</span></h2>
+    <p class="categoria-hero__desc">Planifica, conquista y demuestra tu superioridad táctica.</p>
+  </section>
+
+  <!-- ========== FICHAS DE JUEGOS ========== -->
+  <section class="juegos" data-categoria="Estrategia">
+    <h2 class="seccion__titulo">Juegos Disponibles</h2>
+
+    <div class="juegos__grid">
+
+      <!-- Juego 1 -->
+      <article class="juego-card">
+        <div class="juego-card__img-container">
+          <img 
+            src="img/84360172201000-8-11479.png" 
+            alt="Catan" 
+            class="juego-card__img"
+          >
+          <span class="juego-card__descuento">-15% OFF</span>
+        </div>
+        <div class="juego-card__contenido">
+          <h3 class="juego-card__nombre">Catan</h3>
+          <p class="juego-card__descripcion">
+            Coloniza una isla, recolecta recursos y comercia con otros jugadores 
+            para construir el asentamiento más próspero. Un clásico de la estrategia moderna.
+          </p>
+          <div class="juego-card__precio-container">
+            <span class="juego-card__precio">$25.490</span>
+            <span class="juego-card__precio--tachado">$29.990</span>
+          </div>
+          <div class="juego-card__info">
+            <span>👥 3-4 jugadores</span>
+            <span>⏱️ 60-120 min</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Juego 2 -->
+      <article class="juego-card">
+        <div class="juego-card__img-container">
+          <img 
+            src="img/ticket_to_ride.webp" 
+            alt="Ticket to Ride" 
+            class="juego-card__img"
+          >
+          <span class="juego-card__sin-descuento">Sin descuento</span>
+        </div>
+        <div class="juego-card__contenido">
+          <h3 class="juego-card__nombre">Ticket to Ride</h3>
+          <p class="juego-card__descripcion">
+            Construye rutas ferroviarias a lo largo del mapa, conecta ciudades y 
+            completa tus destinos antes que tus rivales bloqueen el camino.
+          </p>
+          <div class="juego-card__precio-container">
+            <span class="juego-card__precio">$32.990</span>
+          </div>
+          <div class="juego-card__info">
+            <span>👥 2-5 jugadores</span>
+            <span>⏱️ 30-60 min</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Juego 3 -->
+      <article class="juego-card">
+        <div class="juego-card__img-container">
+          <img 
+            src="img/risk.webp" 
+            alt="Risk" 
+            class="juego-card__img"
+          >
+          <span class="juego-card__descuento">-20% OFF</span>
+        </div>
+        <div class="juego-card__contenido">
+          <h3 class="juego-card__nombre">Risk</h3>
+          <p class="juego-card__descripcion">
+            Domina el mundo en este clásico juego de conquista militar. Despliega 
+            tus ejércitos, forma alianzas y traiciona a tus aliados en el momento justo.
+          </p>
+          <div class="juego-card__precio-container">
+            <span class="juego-card__precio">$19.990</span>
+            <span class="juego-card__precio--tachado">$24.990</span>
+          </div>
+          <div class="juego-card__info">
+            <span>👥 2-6 jugadores</span>
+            <span>⏱️ 120+ min</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer__contenedor">
+      <div class="footer__seccion">
+        <h3>🎲 La Taberna del Dado</h3>
+        <p>Tu tienda de juegos de mesa favorita. Llevamos la diversión a tu hogar desde 2024.</p>
+      </div>
+      <div class="footer__seccion">
+        <h3>Categorías</h3>
+        <a href="estrategia.html">Estrategia</a><br>
+        <a href="familiares.html">Familiares</a><br>
+        <a href="cooperativos.html">Cooperativos</a><br>
+        <a href="party.html">Party Games</a>
+      </div>
+      <div class="footer__seccion">
+        <h3>Contacto</h3>
+        <p>📍 Av. Libertador 1234, Santiago</p>
+        <p>📧 contacto@latabernadeldado.cl</p>
+        <p>📞 +56 9 1234 5678</p>
+      </div>
+      <div class="footer__seccion">
+        <h3>Síguenos</h3>
+        <p>Instagram: @latabernadeldado</p>
+        <p>Facebook: /latabernadeldado</p>
+        <p>TikTok: @latabernadeldado</p>
+      </div>
+    </div>
+    <p class="footer__bottom">© 2026 La Taberna del Dado — Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/catalogo.js"></script>
+
+</body>
+</html>
