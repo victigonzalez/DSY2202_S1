@@ -1,0 +1,26 @@
+# Dependencias
+node_modules/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuración de editores / IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs y temporales
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+
+# Variables de entorno (por si más adelante las usas)
+.env
+.env.local
+
+# Archivos comprimidos generados
+*.zip
